@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraWalls</string>
+    <string name="live_wallpaper_description">Interactive 60fps Car, Anime &amp; Cyber Live Wallpapers by AuraWalls</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_favorites">Saved</string>
+    <string name="search_placeholder">Search cars, anime, live effects…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_cars">Cars</string>
+    <string name="filter_anime">Anime</string>
+    <string name="filter_live">Live Motion</string>
+    <string name="action_apply_wallpaper">Apply Wallpaper</string>
+    <string name="action_set_live_wallpaper">Set as Live Wallpaper</string>
+    <string name="action_home_screen">Home Screen</string>
+    <string name="action_lock_screen">Lock Screen</string>
+    <string name="action_both_screens">Home &amp; Lock Screens</string>
+    <string name="action_toggle_preview_overlay">Toggle Clock Preview</string>
+    <string name="action_favorite">Save to Favorites</string>
+    <string name="action_unfavorite">Remove from Favorites</string>
+    <string name="action_back">Navigate back</string>
+    <string name="empty_favorites_title">No Saved Wallpapers Yet</string>
+    <string name="empty_favorites_subtitle">Tap the heart icon on any car, anime, or live wallpaper to collect your favorites here.</string>
+    <string name="empty_search_title">No Matching Wallpapers</string>
+    <string name="empty_search_subtitle">Try searching for GT-R, drift, samurai, shrine, or synthwave.</string>
+    <string name="msg_wallpaper_applied">Wallpaper applied successfully!</string>
+    <string name="msg_wallpaper_error">Could not apply wallpaper. Please try again.</string>
+    <string name="msg_live_wallpaper_opened">Select &quot;Set wallpaper&quot; in the system preview to activate!</string>
+</resources>
